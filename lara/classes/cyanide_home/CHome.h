@@ -88,6 +88,8 @@ bool ch_layout_apply_in_session(double extraLeft, double extraRight, double extr
 bool ch_layout_restore_in_session(void);
 
 // SpringBoard memory-patch tweaks
+bool ch_disable_beta_expiration_alert(void);
+int ch_beta_expiration_alert_status(void);
 bool ch_disable_app_library(void);
 bool ch_disable_icon_fly_in(void);
 bool ch_hide_new_app_dots(void);

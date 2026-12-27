@@ -31,6 +31,8 @@ struct CyanideHomeTweaksView: View {
                         .disabled(!mgr.rcready)
                     NavigationLink("SpringBoard Tools", destination: SpringBoardToolsView(mgr: mgr))
                         .disabled(!mgr.rcready)
+                    NavigationLink("Disable Beta Expired Alert", destination: BetaExpirationAlertView(mgr: mgr))
+                        .disabled(!mgr.rcready)
                     NavigationLink("Switcher Auto-Close", destination: SwitcherAutoCloseView(mgr: mgr))
                         .disabled(!mgr.rcready)
                     NavigationLink("Gravity Lite", destination: GravityLiteView(mgr: mgr))
