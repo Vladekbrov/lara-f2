@@ -30,6 +30,13 @@ struct KernelLabView: View {
                 NavigationLink("Ownership Auditor", destination: OwnershipAuditorView(mgr: mgr))
             }
 
+            Section(header: HeaderLabel(text: "Tweaks", icon: "slider.horizontal.3"),
+                    footer: Text("Things that change observable device behaviour, not just inspect it.")) {
+                NavigationLink("Dashboard", destination: KernelLabDashboardView(mgr: mgr))
+                NavigationLink("File Surgery", destination: KernelLabFileSurgeryView(mgr: mgr))
+                NavigationLink("Gestalt Writer", destination: KernelLabGestaltView(mgr: mgr))
+            }
+
             Section(header: HeaderLabel(text: "Utilities", icon: "wrench.and.screwdriver"),
                     footer: Text("Small tools that are useful on their own.")) {
                 NavigationLink("Symbol Browser", destination: SymbolBrowserView(mgr: mgr))

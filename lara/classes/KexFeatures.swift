@@ -303,7 +303,7 @@ enum KexEdit {
             UserDefaults.standard.set(offset, forKey: backupKey + ".off")
         }
 
-        let r = vfs_overwritebytes(path, off_t(offset), (const void *)data.withUnsafeBytes { $0.baseAddress }, data.count)
+        let r = kex_overwritebytes(path, offset: offset, data: data)
         return r == 0 ? .ok("Patched \(data.count) bytes at offset \(offset) in \((path as NSString).lastPathComponent).")
                       : .err("Patch failed on \(path).")
     }
@@ -315,9 +315,20 @@ enum KexEdit {
             return .err("No backup found for \(path).")
         }
         let offset = UserDefaults.standard.integer(forKey: backupKey + ".off")
-        let r = vfs_overwritebytes(path, off_t(offset), (const void *)data.withUnsafeBytes { $0.baseAddress }, data.count)
+        let r = kex_overwritebytes(path, offset: offset, data: data)
         UserDefaults.standard.removeObject(forKey: backupKey)
         UserDefaults.standard.removeObject(forKey: backupKey + ".off")
         return r == 0 ? .ok("Restored \(path).") : .err("Restore failed on \(path).")
+    }
+}
+
+/// Swift-friendly wrapper around vfs_overwritebytes() that keeps the
+/// UnsafeRawBufferPointer alive for the duration of the call.
+private func kex_overwritebytes(_ path: String, offset: Int64, data: Data) -> Int32 {
+    return data.withUnsafeBytes { (raw: UnsafeRawBufferPointer) -> Int32 in
+        guard let base = raw.baseAddress else { return -1 }
+        return path.withCString { cpath in
+            vfs_overwritebytes(cpath, off_t(offset), base, data.count)
+        }
     }
 }
