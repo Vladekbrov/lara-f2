@@ -80,6 +80,11 @@ struct TweaksView: View {
                     NavigationLink("Screen Time", destination: ScreenTimeView(mgr: mgr))
                 }
                 
+                Section(header: HeaderLabel(text: "Kernel Lab", icon: "atom")) {
+                    NavigationLink("Kernel Lab", destination: KernelLabView(mgr: mgr))
+                        .disabled(!mgr.dsready)
+                }
+
                 Section(header: HeaderLabel(text: "Cyanide Ports", icon: "shippingbox")) {
                     NavigationLink("Home / SpringBoard / Lock Screen", destination: CyanideHomeTweaksView(mgr: mgr))
                         .disabled(!mgr.dsready)

@@ -14,6 +14,7 @@
 #import "apfs.h"
 #import "vfs.h"
 #import "sbx.h"
+#import "kx.h"
 #import "IconServices.h"
 #import "rc.h"
 #import "RemoteCall.h"
