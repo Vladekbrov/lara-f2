@@ -303,4 +303,3 @@ struct KernelLabPresetsView: View {
     }
 }
 
-extension KexPreset: Identifiable {}
