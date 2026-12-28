@@ -976,3 +976,27 @@
 "Disables the color emoji font (backed up first)." = "停用彩色 emoji 字体（先备份）。";
 "Clean Home Screen" = "整洁主屏幕";
 "Clears the App Library and Spotlight search backgrounds." = "清除应用工具程式和 Spotlight 搜索背景。";
+
+"Kit Status" = "工具包狀態";
+"Cleanup" = "清理";
+"Device kit status" = "裝置工具包狀態";
+"One call that gathers everything the Kernel Lab primitives can see. Useful as a quick health check after running the exploit." = "一次呼叫即可收集内核实验室原语能看到的全部内容。执行漏洞利用后适合作为快速健康检查。";
+"Gathering…" = "收集中的…";
+"machine" = "装置";
+"build" = "建构";
+"ready" = "就绪";
+"missing" = "缺失";
+"slide" = "slide";
+"kernel base" = "内核基址";
+"vm entries" = "VM 项目";
+"backups" = "备份";
+"ANE loads" = "ANE 载入";
+"carrier" = "载体";
+"Copy Summary" = "复制摘要";
+"File Surgery copies system files into Documents before touching them. This removes those copies and clears the journal." = "档案手术在改动系统档案前会将其复制到工具程式。此操作会移除这些副本并清空记录。";
+"Backup files" = "备份档案";
+"Remove All Backups" = "移除所有备份";
+"Refresh Count" = "重新整理计数";
+"Removed %d backup file(s)." = "已移除 %d 个备份档案。";
+"Remove all backups?" = "移除所有备份？";
+"This deletes every kex backup file from Documents and clears the journal. Restoring a file afterwards will no longer be possible." = "这将从工具程式中删除每个 kex 备份档案并清空记录。之后将无法再还原档案。";

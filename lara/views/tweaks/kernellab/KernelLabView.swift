@@ -55,8 +55,10 @@ struct KernelLabView: View {
 
             Section(header: HeaderLabel(text: "Utilities", icon: "wrench.and.screwdriver"),
                     footer: Text("Small tools that are useful on their own.")) {
+                NavigationLink("Kit Status", destination: KernelLabStatusView(mgr: mgr))
                 NavigationLink("Symbol Browser", destination: SymbolBrowserView(mgr: mgr))
                 NavigationLink("Task Analyzer", destination: TaskAnalyzerView(mgr: mgr))
+                NavigationLink("Cleanup", destination: KernelLabCleanupView(mgr: mgr))
             }
         }
         .navigationTitle("Kernel Lab")

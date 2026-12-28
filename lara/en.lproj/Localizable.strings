@@ -976,3 +976,27 @@
 "Disables the color emoji font (backed up first)." = "Disables the color emoji font (backed up first).";
 "Clean Home Screen" = "Clean Home Screen";
 "Clears the App Library and Spotlight search backgrounds." = "Clears the App Library and Spotlight search backgrounds.";
+
+"Kit Status" = "Kit Status";
+"Cleanup" = "Cleanup";
+"Device kit status" = "Device kit status";
+"One call that gathers everything the Kernel Lab primitives can see. Useful as a quick health check after running the exploit." = "One call that gathers everything the Kernel Lab primitives can see. Useful as a quick health check after running the exploit.";
+"Gathering…" = "Gathering…";
+"machine" = "machine";
+"build" = "build";
+"ready" = "ready";
+"missing" = "missing";
+"slide" = "slide";
+"kernel base" = "kernel base";
+"vm entries" = "vm entries";
+"backups" = "backups";
+"ANE loads" = "ANE loads";
+"carrier" = "carrier";
+"Copy Summary" = "Copy Summary";
+"File Surgery copies system files into Documents before touching them. This removes those copies and clears the journal." = "File Surgery copies system files into Documents before touching them. This removes those copies and clears the journal.";
+"Backup files" = "Backup files";
+"Remove All Backups" = "Remove All Backups";
+"Refresh Count" = "Refresh Count";
+"Removed %d backup file(s)." = "Removed %d backup file(s).";
+"Remove all backups?" = "Remove all backups?";
+"This deletes every kex backup file from Documents and clears the journal. Restoring a file afterwards will no longer be possible." = "This deletes every kex backup file from Documents and clears the journal. Restoring a file afterwards will no longer be possible.";
