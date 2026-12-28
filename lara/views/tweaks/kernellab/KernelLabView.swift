@@ -33,8 +33,24 @@ struct KernelLabView: View {
             Section(header: HeaderLabel(text: "Tweaks", icon: "slider.horizontal.3"),
                     footer: Text("Things that change observable device behaviour, not just inspect it.")) {
                 NavigationLink("Dashboard", destination: KernelLabDashboardView(mgr: mgr))
+                NavigationLink("Presets", destination: KernelLabPresetsView(mgr: mgr))
                 NavigationLink("File Surgery", destination: KernelLabFileSurgeryView(mgr: mgr))
                 NavigationLink("Gestalt Writer", destination: KernelLabGestaltView(mgr: mgr))
+                NavigationLink("Redirects", destination: KernelLabRedirectView(mgr: mgr))
+            }
+
+            Section(header: HeaderLabel(text: "Reports", icon: "doc.text.magnifyingglass"),
+                    footer: Text("Readable summaries of what the kernel currently allows.")) {
+                NavigationLink("Capabilities", destination: KernelLabCapabilityView(mgr: mgr))
+                NavigationLink("App Scanner", destination: KernelLabAppsView(mgr: mgr))
+            }
+
+            Section(header: HeaderLabel(text: "Deep Kernel", icon: "cpu"),
+                    footer: Text("Lower-level views into the structures the exploit itself walks.")) {
+                NavigationLink("VM Map", destination: KernelLabVMView(mgr: mgr))
+                NavigationLink("Descriptors", destination: KernelLabFDView(mgr: mgr))
+                NavigationLink("IPC Ports", destination: KernelLabIPCView(mgr: mgr))
+                NavigationLink("Kernel Strings", destination: KernelLabStringsView(mgr: mgr))
             }
 
             Section(header: HeaderLabel(text: "Utilities", icon: "wrench.and.screwdriver"),
